@@ -304,21 +304,3 @@ Make sure you've registered and logged in:
 npm run start register <username>
 npm run start login <username>
 ```
-
-## Contributing
-
-This is a learning project, but feel free to fork it and make it your own!
-
-## License
-
-MIT
-
-## Author
-
-Built as part of the Boot.dev backend development course.
-
-## Acknowledgments
-
-- [Boot.dev](https://boot.dev) for the excellent course material
-- [Drizzle ORM](https://orm.drizzle.team/) for the amazing TypeScript ORM
-- The open web and RSS feeds that make this possible!
